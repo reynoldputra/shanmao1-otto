@@ -1,3 +1,5 @@
+**简体中文** | [English](README.en.md)
+
 # ogg_covertor 小智AI OGG 音效批量转换器
 
 本脚本为OGG批量转换工具，支持将输入的音频文件转换为小智可使用的OGG格式

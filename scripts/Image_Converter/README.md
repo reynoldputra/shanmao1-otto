@@ -1,3 +1,5 @@
+**简体中文** | [English](README.en.md)
+
 # LVGL图片转换工具  
 
 这个目录包含两个用于处理和转换图片为LVGL格式的Python脚本：

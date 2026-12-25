@@ -1,3 +1,5 @@
+**简体中文** | [English](README.en.md)
+
 # Otto Robot 板级说明
 
 <p align="center">

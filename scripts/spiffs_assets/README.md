@@ -1,3 +1,5 @@
+**简体中文** | [English](README.en.md)
+
 # SPIFFS Assets Builder
 
 这个脚本用于构建 ESP32 项目的 SPIFFS 资源分区，将各种资源文件打包成可在设备上使用的格式。

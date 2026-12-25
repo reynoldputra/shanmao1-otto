@@ -1,3 +1,5 @@
+<p align="right"><b>简体中文</b> | <a href="README.en.md">English</a></p>
+
 <h1 align="center">闪猫1号 Otto 摄像头版</h1>
 
 <p align="center">
